@@ -4,9 +4,9 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 
 1. Account Number flags: G/L Account Number could indicate which products or services we depend on different vendors for.  Also, instead of yes/no flags, we could count or sum the lifetime invoices.
 
-2. Geographic attributes/flags: State, ZIP, Region, Cornerstone, Business Park, etc.
+2. Geographic attributes/flags: Where does this vendor get used?  HQ?  In the field?  State, ZIP, Region, Cornerstone, Business Park, etc.
 
-3. People: Who typically uses this vendor: Property Manager, Project Manager, Department Head, Asset Manager, etc.
+3. People: Who typically uses this vendor? Property Manager, Project Manager, Department Head, Asset Manager, etc.
 
 4. Time (Range and Frequency): How frequent do we use them?  How long have we been using them for?  When have we used them last?
 
