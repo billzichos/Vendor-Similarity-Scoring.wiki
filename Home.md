@@ -2,7 +2,7 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 
 ###Features to capture for the unsupervised learning (clustering).
 
-1. Account Number flags (GL Account Number could indicates which products or services we depend on different vendors for).  Instead of yes/no flags, we could count or sum the lifetime invoices.
+1. Account Number flags (GL Account Number could indicate which products or services we depend on different vendors for).  Instead of yes/no flags, we could count or sum the lifetime invoices.
 
 2. Geographic attributes/flags: State, ZIP, Region, Cornerstone, Business Park.
 
