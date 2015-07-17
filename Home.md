@@ -2,9 +2,9 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 
 ###Features to capture for the unsupervised learning (clustering).
 
-1. Account Number flags (GL Account Number could indicate which products or services we depend on different vendors for).  Instead of yes/no flags, we could count or sum the lifetime invoices.
+1. Account Number flags: G/L Account Number could indicate which products or services we depend on different vendors for.  Also, instead of yes/no flags, we could count or sum the lifetime invoices.
 
-2. Geographic attributes/flags: State, ZIP, Region, Cornerstone, Business Park.
+2. Geographic attributes/flags: State, ZIP, Region, Cornerstone, Business Park, etc.
 
 3. People: Who typically uses this vendor: Property Manager, Project Manager, Department Head, Asset Manager, etc.
 
@@ -13,4 +13,5 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 5. Value: Are they in good standing with the company?  Outstanding receivables, financials review, D&B/credit score, etc.
 
 6. Others: Vendor Employee Count, Vendor Revenue, Vendor PY Net Income
-###
+
+_Some of these attributes are not known, but could likely be bought._
