@@ -12,5 +12,5 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 
 5. Value: Are they in good standing with the company?  Outstanding receivables, financials review, D&B/credit score, etc.
 
-6. Others: Vendor Employee Size, Vendor Revenue, Vendor PY Net Income
+6. Others: Vendor Employee Count, Vendor Revenue, Vendor PY Net Income
 ###
