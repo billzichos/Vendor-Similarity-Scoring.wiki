@@ -9,3 +9,8 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 3. People: Who typically uses this vendor: Property Manager, Project Manager, Department Head, Asset Manager, etc.
 
 4. Time (Range and Frequency): How frequent do we use them?  How long have we been using them for?  When have we used them last?
+
+5. Value: Are they in good standing with the company?  Outstanding receivables, financials review, D&B/credit score, etc.
+
+6. Others: Vendor Employee Size, Vendor Revenue, Vendor PY Net Income
+###
