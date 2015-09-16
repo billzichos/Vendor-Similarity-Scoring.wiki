@@ -15,3 +15,7 @@ Welcome to the Vendor-Similarity-Scoring wiki!
 6. Others: Vendor Employee Count (may be accomplished with LinkedIn), Vendor Revenue, Vendor PY Net Income
 
 _Some of these attributes are not known, but could likely be bought._
+
+###Resources:
+
+https://en.wikipedia.org/wiki/SimRank
