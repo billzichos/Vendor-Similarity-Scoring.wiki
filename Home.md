@@ -19,3 +19,5 @@ _Some of these attributes are not known, but could likely be bought._
 ###Resources:
 
 https://en.wikipedia.org/wiki/SimRank
+
+http://www.amazon.com/Mining-Heterogeneous-Information-Networks-Methodologies/dp/1608458806/ref=sr_1_1?ie=UTF8&qid=1442420478&sr=8-1&keywords=SimRank
